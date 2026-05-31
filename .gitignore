@@ -1,0 +1,9 @@
+ipl_json/
+out/
+app/node_modules/
+app/dist/
+__pycache__/
+*.pyc
+*.pkl
+.DS_Store
+plan.md
