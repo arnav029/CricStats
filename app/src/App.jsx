@@ -2,8 +2,9 @@ import { useState, useEffect } from "react";
 import Leaderboard from "./components/Leaderboard";
 import PlayerCard from "./components/PlayerCard";
 import SituationExplorer from "./components/SituationExplorer";
+import Guide from "./components/Guide";
 
-const TABS = ["Leaderboard", "Player Card", "Situation Explorer"];
+const TABS = ["Leaderboard", "Player Card", "Situation Explorer", "Guide"];
 
 export default function App() {
   const [players, setPlayers] = useState([]);
@@ -87,6 +88,7 @@ export default function App() {
           />
         )}
         {activeTab === 2 && <SituationExplorer lookup={lookup} />}
+        {activeTab === 3 && <Guide />}
       </main>
     </div>
   );
